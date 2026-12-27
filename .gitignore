@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+/[Dd]ata/[Rr]aw/
+/[Dd]ata/processed/
+/database/*.duckdb*
+/database/*.sqlite*
+# Local credentials and private evaluation logs
+*.pem
+*.key
+credentials*.json
+secrets*.json
+/evaluation/*.jsonl

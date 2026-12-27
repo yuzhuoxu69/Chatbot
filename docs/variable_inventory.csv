@@ -1,0 +1,124 @@
+dataset,variable,label,readstat_type,pandas_dtype,unique_nonmissing
+DEMO_J,SEQN,Respondent sequence number,double,float64,9254
+DEMO_J,SDDSRVYR,Data release cycle,double,float64,1
+DEMO_J,RIDSTATR,Interview/Examination status,double,float64,2
+DEMO_J,RIAGENDR,Gender,double,float64,2
+DEMO_J,RIDAGEYR,Age in years at screening,double,float64,81
+DEMO_J,RIDAGEMN,Age in months at screening - 0 to 24 mos,double,float64,25
+DEMO_J,RIDRETH1,Race/Hispanic origin,double,float64,5
+DEMO_J,RIDRETH3,Race/Hispanic origin w/ NH Asian,double,float64,6
+DEMO_J,RIDEXMON,Six month time period,double,float64,2
+DEMO_J,RIDEXAGM,Age in months at exam - 0 to 19 years,double,float64,240
+DEMO_J,DMQMILIZ,Served active duty in US Armed Forces,double,float64,4
+DEMO_J,DMQADFC,Served in a foreign country,double,float64,3
+DEMO_J,DMDBORN4,Country of birth,double,float64,4
+DEMO_J,DMDCITZN,Citizenship status,double,float64,4
+DEMO_J,DMDYRSUS,Length of time in US,double,float64,11
+DEMO_J,DMDEDUC3,Education level - Children/Youth 6-19,double,float64,17
+DEMO_J,DMDEDUC2,Education level - Adults 20+,double,float64,7
+DEMO_J,DMDMARTL,Marital status,double,float64,7
+DEMO_J,RIDEXPRG,Pregnancy status at exam,double,float64,3
+DEMO_J,SIALANG,Language of SP Interview,double,float64,2
+DEMO_J,SIAPROXY,Proxy used in SP Interview?,double,float64,2
+DEMO_J,SIAINTRP,Interpreter used in SP Interview?,double,float64,2
+DEMO_J,FIALANG,Language of Family Interview,double,float64,2
+DEMO_J,FIAPROXY,Proxy used in Family Interview?,double,float64,2
+DEMO_J,FIAINTRP,Interpreter used in Family Interview?,double,float64,2
+DEMO_J,MIALANG,Language of MEC Interview,double,float64,2
+DEMO_J,MIAPROXY,Proxy used in MEC Interview?,double,float64,2
+DEMO_J,MIAINTRP,Interpreter used in MEC Interview?,double,float64,2
+DEMO_J,AIALANGA,Language of ACASI Interview,double,float64,3
+DEMO_J,DMDHHSIZ,Total number of people in the Household,double,float64,7
+DEMO_J,DMDFMSIZ,Total number of people in the Family,double,float64,7
+DEMO_J,DMDHHSZA,# of children 5 years or younger in HH,double,float64,4
+DEMO_J,DMDHHSZB,# of children 6-17 years old in HH,double,float64,4
+DEMO_J,DMDHHSZE,# of adults 60 years or older in HH,double,float64,4
+DEMO_J,DMDHRGND,HH ref person's gender,double,float64,2
+DEMO_J,DMDHRAGZ,HH ref person's age in years,double,float64,4
+DEMO_J,DMDHREDZ,HH ref person's education level,double,float64,3
+DEMO_J,DMDHRMAZ,HH ref person's marital status,double,float64,3
+DEMO_J,DMDHSEDZ,HH ref person's spouse's education level,double,float64,3
+DEMO_J,WTINT2YR,Full sample 2 year interview weight,double,float64,8068
+DEMO_J,WTMEC2YR,Full sample 2 year MEC exam weight,double,float64,7719
+DEMO_J,SDMVPSU,Masked variance pseudo-PSU,double,float64,2
+DEMO_J,SDMVSTRA,Masked variance pseudo-stratum,double,float64,15
+DEMO_J,INDHHIN2,Annual household income,double,float64,16
+DEMO_J,INDFMIN2,Annual family income,double,float64,16
+DEMO_J,INDFMPIR,Ratio of family income to poverty,double,float64,445
+BMX_J,SEQN,Respondent sequence number,double,float64,8704
+BMX_J,BMDSTATS,Body Measures Component Status Code,double,float64,4
+BMX_J,BMXWT,Weight (kg),double,float64,1405
+BMX_J,BMIWT,Weight Comment,double,float64,3
+BMX_J,BMXRECUM,Recumbent Length (cm),double,float64,444
+BMX_J,BMIRECUM,Recumbent Length Comment,double,float64,1
+BMX_J,BMXHEAD,Head Circumference (cm),double,float64,88
+BMX_J,BMIHEAD,Head Circumference Comment,double,float64,0
+BMX_J,BMXHT,Standing Height (cm),double,float64,1033
+BMX_J,BMIHT,Standing Height Comment,double,float64,2
+BMX_J,BMXBMI,Body Mass Index (kg/m**2),double,float64,440
+BMX_J,BMXLEG,Upper Leg Length (cm),double,float64,246
+BMX_J,BMILEG,Upper Leg Length Comment,double,float64,1
+BMX_J,BMXARML,Upper Arm Length (cm),double,float64,347
+BMX_J,BMIARML,Upper Arm Length Comment,double,float64,1
+BMX_J,BMXARMC,Arm Circumference (cm),double,float64,393
+BMX_J,BMIARMC,Arm Circumference Comment,double,float64,1
+BMX_J,BMXWAIST,Waist Circumference (cm),double,float64,1035
+BMX_J,BMIWAIST,Waist Circumference Comment,double,float64,1
+BMX_J,BMXHIP,Hip Circumference (cm),double,float64,751
+BMX_J,BMIHIP,Hip Circumference Comment,double,float64,1
+DIQ_J,SEQN,Respondent sequence number,double,float64,8897
+DIQ_J,DIQ010,Doctor told you have diabetes,double,float64,4
+DIQ_J,DID040,Age when first told you had diabetes,double,float64,80
+DIQ_J,DIQ160,Ever told you have prediabetes,double,float64,3
+DIQ_J,DIQ170,Ever told have health risk for diabetes,double,float64,3
+DIQ_J,DIQ172,Feel could be at risk for diabetes,double,float64,4
+DIQ_J,DIQ175A,Family history,double,float64,2
+DIQ_J,DIQ175B,Overweight,double,float64,1
+DIQ_J,DIQ175C,Age,double,float64,1
+DIQ_J,DIQ175D,Poor diet,double,float64,1
+DIQ_J,DIQ175E,Race,double,float64,1
+DIQ_J,DIQ175F,Had a baby weighed over 9 lbs. at birth,double,float64,1
+DIQ_J,DIQ175G,Lack of physical activity,double,float64,1
+DIQ_J,DIQ175H,High blood pressure,double,float64,1
+DIQ_J,DIQ175I,High blood sugar,double,float64,1
+DIQ_J,DIQ175J,High cholesterol,double,float64,1
+DIQ_J,DIQ175K,Hypoglycemic,double,float64,1
+DIQ_J,DIQ175L,Extreme hunger,double,float64,1
+DIQ_J,DIQ175M,Tingling/numbness in hands or feet,double,float64,1
+DIQ_J,DIQ175N,Blurred vision,double,float64,1
+DIQ_J,DIQ175O,Increased fatigue,double,float64,1
+DIQ_J,DIQ175P,Anyone could be at risk,double,float64,1
+DIQ_J,DIQ175Q,Doctor warning,double,float64,1
+DIQ_J,DIQ175R,"Other, specify",double,float64,1
+DIQ_J,DIQ175S,Gestational diabetes,double,float64,1
+DIQ_J,DIQ175T,Frequent urination,double,float64,1
+DIQ_J,DIQ175U,Thirst,double,float64,1
+DIQ_J,DIQ175V,Craving for sweet/eating a lot of sugar,double,float64,1
+DIQ_J,DIQ175W,Medication,double,float64,1
+DIQ_J,DIQ175X,Polycystic ovarian syndrome,double,float64,1
+DIQ_J,DIQ180,Had blood tested past three years,double,float64,4
+DIQ_J,DIQ050,Taking insulin now,double,float64,3
+DIQ_J,DID060,How long taking insulin,double,float64,37
+DIQ_J,DIQ060U,Unit of measure (month/year),double,float64,2
+DIQ_J,DIQ070,Take diabetic pills to lower blood sugar,double,float64,3
+DIQ_J,DIQ230,How long ago saw a diabetes specialist,double,float64,6
+DIQ_J,DIQ240,Is there one Dr you see for diabetes,double,float64,3
+DIQ_J,DID250,Past year how many times seen doctor,double,float64,19
+DIQ_J,DID260,How often check blood for glucose/sugar,double,float64,14
+DIQ_J,DIQ260U,Unit of measure (day/week/month/year),double,float64,4
+DIQ_J,DIQ275,Past year Dr checked for A1C,double,float64,3
+DIQ_J,DIQ280,What was your last A1C level,double,float64,63
+DIQ_J,DIQ291,What does Dr say A1C should be,double,float64,8
+DIQ_J,DIQ300S,What was your recent SBP,double,float64,87
+DIQ_J,DIQ300D,What was your recent DBP,double,float64,62
+DIQ_J,DID310S,What does Dr say SBP should be,double,float64,41
+DIQ_J,DID310D,What does Dr say DBP should be,double,float64,37
+DIQ_J,DID320,What was most recent LDL number,double,float64,97
+DIQ_J,DID330,What does Dr say LDL should be,double,float64,33
+DIQ_J,DID341,Past year times Dr check feet for sores,double,float64,23
+DIQ_J,DID350,How often do you check your feet,double,float64,14
+DIQ_J,DIQ350U,Unit of measure (day/week/month/year),double,float64,4
+DIQ_J,DIQ360,Last time had pupils dilated for exam,double,float64,6
+DIQ_J,DIQ080,Diabetes affected eyes/had retinopathy,double,float64,3
+GHB_J,SEQN,Respondent sequence number,double,float64,6401
+GHB_J,LBXGH,Glycohemoglobin (%),double,float64,94

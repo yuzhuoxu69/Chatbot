@@ -1,0 +1,133 @@
+relation,raw_variable,analysis_variable,label,sql_type,definition,cdc_source
+demographics,SEQN,participant_id,Respondent sequence number,BIGINT,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SEQN
+demographics,SDDSRVYR,,Data release cycle,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SDDSRVYR
+demographics,RIDSTATR,,Interview/Examination status,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDSTATR
+demographics,RIAGENDR,sex,Gender,DOUBLE,"1=Male, 2=Female",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIAGENDR
+demographics,RIDAGEYR,age,Age in years at screening,DOUBLE,80 means 80+,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDAGEYR
+demographics,RIDAGEMN,,Age in months at screening - 0 to 24 mos,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDAGEMN
+demographics,RIDRETH1,,Race/Hispanic origin,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDRETH1
+demographics,RIDRETH3,race_ethnicity,Race/Hispanic origin w/ NH Asian,DOUBLE,"1=Mexican American, 2=Other Hispanic, 3=Non-Hispanic White, 4=Non-Hispanic Black, 6=Non-Hispanic Asian, 7=Other or multiracial",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDRETH3
+demographics,RIDEXMON,,Six month time period,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDEXMON
+demographics,RIDEXAGM,,Age in months at exam - 0 to 19 years,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDEXAGM
+demographics,DMQMILIZ,,Served active duty in US Armed Forces,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMQMILIZ
+demographics,DMQADFC,,Served in a foreign country,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMQADFC
+demographics,DMDBORN4,,Country of birth,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDBORN4
+demographics,DMDCITZN,,Citizenship status,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDCITZN
+demographics,DMDYRSUS,,Length of time in US,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDYRSUS
+demographics,DMDEDUC3,,Education level - Children/Youth 6-19,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDEDUC3
+demographics,DMDEDUC2,education,Education level - Adults 20+,DOUBLE,"1=Below grade 9, 2=Grades 9–11 or grade 12 without diploma, 3=High school graduate or equivalent, 4=Some college or associate degree, 5=College graduate or higher, 7=Refused, 9=Don't know",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDEDUC2
+demographics,DMDMARTL,,Marital status,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDMARTL
+demographics,RIDEXPRG,pregnancy_status,Pregnancy status at exam,DOUBLE,"1=Pregnant, 2=Not pregnant, 3=Undetermined",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#RIDEXPRG
+demographics,SIALANG,,Language of SP Interview,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SIALANG
+demographics,SIAPROXY,,Proxy used in SP Interview?,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SIAPROXY
+demographics,SIAINTRP,,Interpreter used in SP Interview?,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SIAINTRP
+demographics,FIALANG,,Language of Family Interview,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#FIALANG
+demographics,FIAPROXY,,Proxy used in Family Interview?,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#FIAPROXY
+demographics,FIAINTRP,,Interpreter used in Family Interview?,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#FIAINTRP
+demographics,MIALANG,,Language of MEC Interview,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#MIALANG
+demographics,MIAPROXY,,Proxy used in MEC Interview?,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#MIAPROXY
+demographics,MIAINTRP,,Interpreter used in MEC Interview?,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#MIAINTRP
+demographics,AIALANGA,,Language of ACASI Interview,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#AIALANGA
+demographics,DMDHHSIZ,,Total number of people in the Household,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHHSIZ
+demographics,DMDFMSIZ,,Total number of people in the Family,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDFMSIZ
+demographics,DMDHHSZA,,# of children 5 years or younger in HH,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHHSZA
+demographics,DMDHHSZB,,# of children 6-17 years old in HH,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHHSZB
+demographics,DMDHHSZE,,# of adults 60 years or older in HH,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHHSZE
+demographics,DMDHRGND,,HH ref person's gender,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHRGND
+demographics,DMDHRAGZ,,HH ref person's age in years,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHRAGZ
+demographics,DMDHREDZ,,HH ref person's education level,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHREDZ
+demographics,DMDHRMAZ,,HH ref person's marital status,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHRMAZ
+demographics,DMDHSEDZ,,HH ref person's spouse's education level,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#DMDHSEDZ
+demographics,WTINT2YR,interview_weight,Full sample 2 year interview weight,DOUBLE,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#WTINT2YR
+demographics,WTMEC2YR,exam_weight,Full sample 2 year MEC exam weight,DOUBLE,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#WTMEC2YR
+demographics,SDMVPSU,psu,Masked variance pseudo-PSU,DOUBLE,"1=Masked PSU within stratum, 2=Masked PSU within stratum",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SDMVPSU
+demographics,SDMVSTRA,strata,Masked variance pseudo-stratum,DOUBLE,"134=Masked stratum, 135=Masked stratum, 136=Masked stratum, 137=Masked stratum, 138=Masked stratum, 139=Masked stratum, 140=Masked stratum, 141=Masked stratum, 142=Masked stratum, 143=Masked stratum, 144=Masked stratum, 145=Masked stratum, 146=Masked stratum, 147=Masked stratum, 148=Masked stratum",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#SDMVSTRA
+demographics,INDHHIN2,,Annual household income,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#INDHHIN2
+demographics,INDFMIN2,,Annual family income,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#INDFMIN2
+demographics,INDFMPIR,poverty_income_ratio,Ratio of family income to poverty,DOUBLE,5 means 5+,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm#INDFMPIR
+body_measures,SEQN,participant_id,Respondent sequence number,BIGINT,Component key linked to demographics.SEQN,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#SEQN
+body_measures,BMDSTATS,,Body Measures Component Status Code,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMDSTATS
+body_measures,BMXWT,weight_kg,Weight (kg),DOUBLE,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXWT
+body_measures,BMIWT,,Weight Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIWT
+body_measures,BMXRECUM,,Recumbent Length (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXRECUM
+body_measures,BMIRECUM,,Recumbent Length Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIRECUM
+body_measures,BMXHEAD,,Head Circumference (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXHEAD
+body_measures,BMIHEAD,,Head Circumference Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIHEAD
+body_measures,BMXHT,height_cm,Standing Height (cm),DOUBLE,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXHT
+body_measures,BMIHT,,Standing Height Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIHT
+body_measures,BMXBMI,bmi,Body Mass Index (kg/m**2),DOUBLE,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXBMI
+body_measures,BMXLEG,,Upper Leg Length (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXLEG
+body_measures,BMILEG,,Upper Leg Length Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMILEG
+body_measures,BMXARML,,Upper Arm Length (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXARML
+body_measures,BMIARML,,Upper Arm Length Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIARML
+body_measures,BMXARMC,,Arm Circumference (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXARMC
+body_measures,BMIARMC,,Arm Circumference Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIARMC
+body_measures,BMXWAIST,,Waist Circumference (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXWAIST
+body_measures,BMIWAIST,,Waist Circumference Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIWAIST
+body_measures,BMXHIP,,Hip Circumference (cm),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMXHIP
+body_measures,BMIHIP,,Hip Circumference Comment,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm#BMIHIP
+diabetes_questionnaire,SEQN,participant_id,Respondent sequence number,BIGINT,Component key linked to demographics.SEQN,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#SEQN
+diabetes_questionnaire,DIQ010,diabetes_status,Doctor told you have diabetes,DOUBLE,"1=Yes, 2=No, 3=Borderline, 7=Refused, 9=Don't know",https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ010
+diabetes_questionnaire,DID040,,Age when first told you had diabetes,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID040
+diabetes_questionnaire,DIQ160,,Ever told you have prediabetes,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ160
+diabetes_questionnaire,DIQ170,,Ever told have health risk for diabetes,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ170
+diabetes_questionnaire,DIQ172,,Feel could be at risk for diabetes,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ172
+diabetes_questionnaire,DIQ175A,,Family history,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175A
+diabetes_questionnaire,DIQ175B,,Overweight,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175B
+diabetes_questionnaire,DIQ175C,,Age,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175C
+diabetes_questionnaire,DIQ175D,,Poor diet,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175D
+diabetes_questionnaire,DIQ175E,,Race,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175E
+diabetes_questionnaire,DIQ175F,,Had a baby weighed over 9 lbs. at birth,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175F
+diabetes_questionnaire,DIQ175G,,Lack of physical activity,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175G
+diabetes_questionnaire,DIQ175H,,High blood pressure,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175H
+diabetes_questionnaire,DIQ175I,,High blood sugar,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175I
+diabetes_questionnaire,DIQ175J,,High cholesterol,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175J
+diabetes_questionnaire,DIQ175K,,Hypoglycemic,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175K
+diabetes_questionnaire,DIQ175L,,Extreme hunger,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175L
+diabetes_questionnaire,DIQ175M,,Tingling/numbness in hands or feet,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175M
+diabetes_questionnaire,DIQ175N,,Blurred vision,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175N
+diabetes_questionnaire,DIQ175O,,Increased fatigue,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175O
+diabetes_questionnaire,DIQ175P,,Anyone could be at risk,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175P
+diabetes_questionnaire,DIQ175Q,,Doctor warning,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175Q
+diabetes_questionnaire,DIQ175R,,"Other, specify",DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175R
+diabetes_questionnaire,DIQ175S,,Gestational diabetes,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175S
+diabetes_questionnaire,DIQ175T,,Frequent urination,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175T
+diabetes_questionnaire,DIQ175U,,Thirst,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175U
+diabetes_questionnaire,DIQ175V,,Craving for sweet/eating a lot of sugar,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175V
+diabetes_questionnaire,DIQ175W,,Medication,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175W
+diabetes_questionnaire,DIQ175X,,Polycystic ovarian syndrome,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ175X
+diabetes_questionnaire,DIQ180,,Had blood tested past three years,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ180
+diabetes_questionnaire,DIQ050,,Taking insulin now,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ050
+diabetes_questionnaire,DID060,,How long taking insulin,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID060
+diabetes_questionnaire,DIQ060U,,Unit of measure (month/year),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ060U
+diabetes_questionnaire,DIQ070,,Take diabetic pills to lower blood sugar,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ070
+diabetes_questionnaire,DIQ230,,How long ago saw a diabetes specialist,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ230
+diabetes_questionnaire,DIQ240,,Is there one Dr you see for diabetes,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ240
+diabetes_questionnaire,DID250,,Past year how many times seen doctor,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID250
+diabetes_questionnaire,DID260,,How often check blood for glucose/sugar,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID260
+diabetes_questionnaire,DIQ260U,,Unit of measure (day/week/month/year),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ260U
+diabetes_questionnaire,DIQ275,,Past year Dr checked for A1C,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ275
+diabetes_questionnaire,DIQ280,,What was your last A1C level,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ280
+diabetes_questionnaire,DIQ291,,What does Dr say A1C should be,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ291
+diabetes_questionnaire,DIQ300S,,What was your recent SBP,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ300S
+diabetes_questionnaire,DIQ300D,,What was your recent DBP,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ300D
+diabetes_questionnaire,DID310S,,What does Dr say SBP should be,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID310S
+diabetes_questionnaire,DID310D,,What does Dr say DBP should be,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID310D
+diabetes_questionnaire,DID320,,What was most recent LDL number,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID320
+diabetes_questionnaire,DID330,,What does Dr say LDL should be,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID330
+diabetes_questionnaire,DID341,,Past year times Dr check feet for sores,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID341
+diabetes_questionnaire,DID350,,How often do you check your feet,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DID350
+diabetes_questionnaire,DIQ350U,,Unit of measure (day/week/month/year),DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ350U
+diabetes_questionnaire,DIQ360,,Last time had pupils dilated for exam,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ360
+diabetes_questionnaire,DIQ080,,Diabetes affected eyes/had retinopathy,DOUBLE,Raw field only. Code interpretation pending.,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm#DIQ080
+glycohemoglobin,SEQN,participant_id,Respondent sequence number,BIGINT,Component key linked to demographics.SEQN,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GHB_J.htm#SEQN
+glycohemoglobin,LBXGH,hba1c,Glycohemoglobin (%),DOUBLE,Unchanged,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GHB_J.htm#LBXGH
+participant_master,,has_bmx_record,Component membership,BOOLEAN,True when SEQN exists in body_measures,
+participant_master,,has_diq_record,Component membership,BOOLEAN,True when SEQN exists in diabetes_questionnaire,
+participant_master,,has_ghb_record,Component membership,BOOLEAN,True when SEQN exists in glycohemoglobin,
+adult_analysis,,age_group,Derived,VARCHAR,"Age in years grouped as 20–39, 40–59 or 60+.",
+adult_analysis,,bmi_category,Derived,VARCHAR,"BMI <18.5 Underweight, [18.5,25) Normal weight, [25,30) Overweight, >=30 Obesity.",
+adult_analysis,,obesity,Derived,INTEGER,"BMI >=30 gives 1, below 30 gives 0.",
+adult_analysis,,diagnosed_diabetes,Derived,INTEGER,"Self-report only. DIQ010 1 gives 1, 2 gives 0, all others NULL.",
+adult_analysis,,hba1c_category,Derived,VARCHAR,"HbA1c (%) <5.7 Normal range, [5.7,6.5) Prediabetes range, >=6.5 Diabetes range. Laboratory ranges only.",
+adult_analysis,,known_pregnancy,Derived,INTEGER,"RIDEXPRG 1 gives 1, 2 gives 0, unknown or unavailable gives NULL.",
